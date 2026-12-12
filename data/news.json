@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-11T22:37:19.675393+00:00",
+ "updated": "2026-12-12T12:51:44.344436+00:00",
  "items": [
+  {
+   "title": "AI fan films have none of their low-budget predecessors’ human charm",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+   "source": "The Verge",
+   "date": "2026-12-12T12:00:00+00:00",
+   "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their…",
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AIBatman.jpg?quality=90&#038;strip=all&#038;crop=0,0,92.466247558594,94.906056078174",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+   "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+   "source": "TechCrunch",
+   "date": "2026-12-12T00:11:21+00:00",
+   "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+   "img": "",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+   "source": "The Verge",
+   "date": "2026-12-11T23:13:05+00:00",
+   "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made…",
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Nikon Japan Warns of a Z70 Shortage",
+   "link": "https://petapixel.com/2026/12/11/nikon-japan-warns-of-a-z70-shortage/",
+   "source": "PetaPixel",
+   "date": "2026-12-11T23:00:13+00:00",
+   "summary": "The Nikon Z70 is a great camera. Photographers appear to agree, prompting Nikon to warn Japanese customers that they might not receive Z70 preorders on time. [ Read More…",
+   "img": "https://petapixel.com/assets/uploads/2026/12/nikon-z70-shortage-featured.jpg",
+   "cat": "Cameras"
+  },
   {
    "title": "Photographer Captures Stunning 4K Timelapse of French Polynesia’s Night Skies",
    "link": "https://petapixel.com/2026/12/11/photographer-captures-stunning-4k-timelapse-of-french-polynesias-night-skies/",
@@ -8,6 +44,15 @@
    "date": "2026-12-11T22:00:44+00:00",
    "summary": "Photographer Gavin Heffernan has created a spectacular 4K timelapse film of Mo’orea, a volcanic island in French Polynesia, capturing everything from dramatic tropical…",
    "img": "https://petapixel.com/assets/uploads/2026/12/Gavin-Heffernan-French-Polynesia.jpg",
+   "cat": "Cameras"
+  },
+  {
+   "title": "Editing narratives from nature in ‘The Biggest Little Farm’ Series",
+   "link": "https://nofilmschool.com/editing-narratives-from-nature-in-the-biggest-little-farm-series",
+   "source": "No Film School",
+   "date": "2026-12-11T22:00:02+00:00",
+   "summary": "The Biggest Little Farm Series is a sequel to the 2019 film about a transformed farm in Moorpark, California. Unlike some documentaries built primarily around…",
+   "img": "https://nofilmschool.com/media-library/image.jpg?id=68863783&width=980",
    "cat": "Cameras"
   },
   {
@@ -218,24 +263,6 @@
    "cat": "Tech and AI"
   },
   {
-   "title": "Logitech’s Harmony remotes are unresponsive or slow due to an ongoing server issue",
-   "link": "https://www.theverge.com/tech/1054770/logitech-harmony-universal-remote-server-outage-hub-alexa-google",
-   "source": "The Verge",
-   "date": "2026-12-11T18:09:24+00:00",
-   "summary": "Over the past two days the Logitech Harmony subreddit has filled with reports from users suddenly finding their universal remotes functioning slowly, or not at all…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/4119046/logitech-harmony-elite-9741.0.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "Repairing Snap’s Specs AR glasses won’t be easy, iFixit’s teardown finds",
-   "link": "https://www.theverge.com/tech/1054866/snap-specs-ar-glasses-ifixit-teardown-difficult-glue",
-   "source": "The Verge",
-   "date": "2026-12-11T18:02:18+00:00",
-   "summary": "Preorders for Snap's Specs AR smart glasses opened earlier this month, and if you're planning to drop $2,195 on the wearable you'll want to do everything in your power…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ifixitsnap.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "cat": "Tech and AI"
-  },
-  {
    "title": "YouTube Says Culture Starts Online – Paid Search Teams Hear About It Last via @sejournal, @gregjarboe",
    "link": "https://www.searchenginejournal.com/youtube-says-culture-starts-online-paid-search-teams-hear-about-it-last/600507/",
    "source": "Search Engine Journal",
@@ -254,38 +281,11 @@
    "cat": "Cameras"
   },
   {
-   "title": "Ilford Delta 3200 Is More Than Just a Low-Light Film",
-   "link": "https://petapixel.com/2026/12/11/ilford-delta-3200-is-more-than-just-a-low-light-film/",
-   "source": "PetaPixel",
-   "date": "2026-12-11T17:48:21+00:00",
-   "summary": "Ilford Delta 3200 is a lovely film that is somehow greater than the sum of its parts. Known for its ultra-high speed, relatively good sharpness (despite that high…",
-   "img": "https://petapixel.com/assets/uploads/2026/12/Ilford-Delta-3200-Is-More-Than-Just-a-Low-Light-Film.jpg",
-   "cat": "Cameras"
-  },
-  {
    "title": "Threads gets its own version of Instagram’s ‘Close Friends’",
    "link": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/",
    "source": "TechCrunch",
    "date": "2026-12-11T17:45:13+00:00",
    "summary": "Threads' new feature lets users share more personal or unfiltered posts with a select group of up to 50 people.",
-   "img": "",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "Oppo Teases a Dual-Lens Camera and Sparks Osmo and Luna Comparisons",
-   "link": "https://petapixel.com/2026/12/11/oppo-teases-a-dual-lens-camera-and-sparks-osmo-and-luna-comparisons/",
-   "source": "PetaPixel",
-   "date": "2026-12-11T17:39:45+00:00",
-   "summary": "Oppo is developing a dedicated camera with dual lenses, a Type 1 sensor, and a claimed 17 stops of dynamic range. [ Read More ]",
-   "img": "https://petapixel.com/assets/uploads/2026/12/oppo-teaser-featured.jpg",
-   "cat": "Cameras"
-  },
-  {
-   "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-   "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-   "source": "TechCrunch",
-   "date": "2026-12-11T16:10:27+00:00",
-   "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
    "img": "",
    "cat": "Tech and AI"
   },
@@ -326,15 +326,6 @@
    "cat": "Drones"
   },
   {
-   "title": "Godox Joins the Keychain Camera Craze With Film Roll, Cassette Tape, and Cat Designs",
-   "link": "https://petapixel.com/2026/12/11/godox-joins-the-keychain-camera-craze-with-film-roll-cassette-tape-and-cat-designs/",
-   "source": "PetaPixel",
-   "date": "2026-12-11T14:16:08+00:00",
-   "summary": "Godox has jumped into the keychain camera craze in style, debuting three very different models — including a Tamagotchi-looking camera shaped like a cat. [ Read More ]",
-   "img": "https://petapixel.com/assets/uploads/2026/12/godox-c-series-keychain-cameras-1.jpg",
-   "cat": "Audio and Light"
-  },
-  {
    "title": "The Price of American Drone Dominance: Is the Industry Running Out of Runway? DRONELIFE Exclusive Op-Ed",
    "link": "https://dronelife.com/2026/12/11/american-drone-industry-outlook-2027/",
    "source": "DroneLife",
@@ -371,11 +362,11 @@
    "cat": "Drones"
   },
   {
-   "title": "Google Puts AI Overview & AI Mode Clicks In GA4 & Search Console API via @sejournal, @MattGSouthern",
+   "title": "AI Overview & AI Mode Clicks Now Show Up In GA4 & Search Console API via @sejournal, @MattGSouthern",
    "link": "https://www.searchenginejournal.com/google-ai-overview-ai-mode-clicks-ga4-search-console-api/601140/",
    "source": "Search Engine Journal",
    "date": "2026-12-11T08:00:31+00:00",
-   "summary": "A new Analytics report and an API update bring AI Overviews and AI Mode clicks, impressions and CTR into reporting outside Search Console. The post Google Puts AI…",
+   "summary": "A new Analytics report and an API update bring AI Overviews and AI Mode clicks, impressions and CTR into reporting outside Search Console. The post AI Overview & AI Mode…",
    "img": "",
    "cat": "Marketing"
   },
@@ -398,20 +389,20 @@
    "cat": "Drones"
   },
   {
-   "title": "SEO Still Grew At Chewy As AI Referrals Rose 790% From A Small Base via @sejournal, @MattGSouthern",
+   "title": "Chewy’s AI Referrals Convert Better Than SEO So Far, CEO Says via @sejournal, @MattGSouthern",
    "link": "https://www.searchenginejournal.com/chewy-seo-traffic-growth-ai-referrals/601127/",
    "source": "Search Engine Journal",
    "date": "2026-12-11T06:30:40+00:00",
-   "summary": "An online retailer's CEO says organic search traffic still grew last quarter as AI-referred traffic rose quickly from a small base. The post SEO Still Grew At Chewy As…",
+   "summary": "An online retailer's CEO says organic search traffic still grew last quarter as AI-referred traffic rose quickly from a small base. The post Chewy’s AI Referrals Convert…",
    "img": "",
    "cat": "Marketing"
   },
   {
-   "title": "Google’s Rater Guidelines Add Guidance On Old Pages & Fake Dates via @sejournal, @MattGSouthern",
+   "title": "Old Pages Can Still Rate High, Google’s Rater Guidelines Say via @sejournal, @MattGSouthern",
    "link": "https://www.searchenginejournal.com/googles-rater-guidelines-add-guidance-on-old-pages-fake-dates/601118/",
    "source": "Search Engine Journal",
    "date": "2026-12-11T05:05:47+00:00",
-   "summary": "Updated Google search rater guidelines add a section on outdated content, covering fake dates and when old pages can still earn high ratings. The post Google’s Rater…",
+   "summary": "Updated Google search rater guidelines add a section on outdated content, covering fake dates and when old pages can still earn high ratings. The post Old Pages Can…",
    "img": "",
    "cat": "Marketing"
   },
