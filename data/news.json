@@ -1,6 +1,105 @@
 {
- "updated": "2026-12-17T21:36:51.101857+00:00",
+ "updated": "2026-12-18T03:03:09.227157+00:00",
  "items": [
+  {
+   "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+   "source": "The Verge",
+   "date": "2026-12-18T02:01:55+00:00",
+   "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how…",
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+   "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+   "source": "TechCrunch",
+   "date": "2026-12-18T01:32:25+00:00",
+   "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+   "img": "",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+   "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+   "source": "TechCrunch",
+   "date": "2026-12-18T01:02:00+00:00",
+   "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+   "img": "",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
+   "link": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
+   "source": "The Verge",
+   "date": "2026-12-17T23:52:44+00:00",
+   "summary": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile…",
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-1726228474.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
+   "link": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
+   "source": "The Verge",
+   "date": "2026-12-17T23:05:35+00:00",
+   "summary": "At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. Fast forward…",
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_6183.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Netflix will stream the World Cup in 2030 and 2034",
+   "link": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034",
+   "source": "The Verge",
+   "date": "2026-12-17T23:04:20+00:00",
+   "summary": "Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive English and Spanish broadcast rights in the US for…",
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2305264494.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+   "link": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
+   "source": "TechCrunch",
+   "date": "2026-12-17T22:55:45+00:00",
+   "summary": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
+   "img": "",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Build a Look Library You Can Reuse in Premiere",
+   "link": "https://nofilmschool.com/build-a-look-library-you-can-reuse-in-premiere",
+   "source": "No Film School",
+   "date": "2026-12-17T22:47:08+00:00",
+   "summary": "A good look is rarely the result of one control. It usually comes from a combination of decisions: the density of the contrast curve, the way color separates in the…",
+   "img": "https://nofilmschool.com/media-library/image.png?id=68926412&width=980",
+   "cat": "Cameras"
+  },
+  {
+   "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+   "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+   "source": "TechCrunch",
+   "date": "2026-12-17T22:16:36+00:00",
+   "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a…",
+   "img": "",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Googlebooks are getting a new Apps Lab for running Linux apps",
+   "link": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
+   "source": "The Verge",
+   "date": "2026-12-17T22:00:03+00:00",
+   "summary": "Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going…",
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268755_Google_event_Acer_Googlebook_14_ADiBenedetto_0001.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Congress found a guy they’re madder at than Jensen Huang",
+   "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+   "source": "The Verge",
+   "date": "2026-12-17T21:56:23+00:00",
+   "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his…",
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309648226.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "cat": "Tech and AI"
+  },
   {
    "title": "VW spinoff Scout Motors will build an off-road Audi for the US market",
    "link": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/",
@@ -56,51 +155,6 @@
    "cat": "Cameras"
   },
   {
-   "title": "Hoto’s electric PixelDrive screwdriver is matching its lowest price to date",
-   "link": "https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale",
-   "source": "The Verge",
-   "date": "2026-12-17T20:15:00+00:00",
-   "summary": "If you’re looking to expand your toolbox and tackle some projects over the holidays, Hoto’s rechargeable tools are discounted by up to 40 percent until December 24th…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Hoto-PixelDrive-Deal-Image.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-   "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-   "source": "TechCrunch",
-   "date": "2026-12-17T19:55:41+00:00",
-   "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
-   "img": "",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "Small pipes could be a big business—if Autofac can automate it",
-   "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
-   "source": "TechCrunch",
-   "date": "2026-12-17T19:30:32+00:00",
-   "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the…",
-   "img": "",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "The latest MacBook Air is now as cheap as it was on Black Friday",
-   "link": "https://www.theverge.com/gadgets/1058340/apple-macbook-air-m5-neo-deal-sale",
-   "source": "The Verge",
-   "date": "2026-12-17T19:15:00+00:00",
-   "summary": "Apple’s MacBook Neo might be tempting now that it’s on sale for $629 ($70 off), but if you need a little more power for the occasional photo or video editing project…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/268408_Apple_MacBook_Air_15_M5_laptop_ADiBenedetto_0002.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "Google Finance lands on iPhone with a dedicated iOS app",
-   "link": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/",
-   "source": "TechCrunch",
-   "date": "2026-12-17T19:01:29+00:00",
-   "summary": "The app lets users track and understand investments, create or modify portfolios, ask finance questions, and more.",
-   "img": "",
-   "cat": "Tech and AI"
-  },
-  {
    "title": "All the Character Archetypes in 'The Lord of the Rings: The Return of the King'",
    "link": "https://nofilmschool.com/rotk-character-archetypes",
    "source": "No Film School",
@@ -110,15 +164,6 @@
    "cat": "Cameras"
   },
   {
-   "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-   "source": "The Verge",
-   "date": "2026-12-17T18:53:08+00:00",
-   "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-17-at-1.45.23-PM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "cat": "Tech and AI"
-  },
-  {
    "title": "Check Out Vimeo’s 2026 Best of the Year Staff Picks Selections",
    "link": "https://nofilmschool.com/vimeo-best-of-the-year-staff-picks-2026",
    "source": "No Film School",
@@ -126,42 +171,6 @@
    "summary": "It must be the end of the year because we’re starting to see “best of” roundups drop. At this point, it’s a tradition that deserves a fresh cup of coffee and 15 to 30…",
    "img": "https://nofilmschool.com/media-library/illustrated-vimeo-staff-pick-best-of-the-year-badge-surrounded-by-lush-jungle-foliage.png?id=68952044&width=980",
    "cat": "Cameras"
-  },
-  {
-   "title": "Mistral takes aim at China’s open AI dominance with two new models",
-   "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-   "source": "TechCrunch",
-   "date": "2026-12-17T18:29:37+00:00",
-   "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights…",
-   "img": "",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "You can use Claude to dictate text in other apps and websites now",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-   "source": "The Verge",
-   "date": "2026-12-17T18:12:25+00:00",
-   "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/claude-quick-write-beta.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "Nintendo’s Switch 2 Sports Resort bundle is $50 off for the holidays",
-   "link": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
-   "source": "The Verge",
-   "date": "2026-12-17T18:12:00+00:00",
-   "summary": "If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2 and Switch…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/NintendoSwitch2_NintendoSwitchSportsResort_Screenshot_11.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "Lovable now lets you vibe-code native iOS and Android apps",
-   "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
-   "source": "TechCrunch",
-   "date": "2026-12-17T18:09:35+00:00",
-   "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
-   "img": "",
-   "cat": "Tech and AI"
   },
   {
    "title": "Why ‘Dune: Part Three’ Was Shot on 65mm Film Instead of Digital",
@@ -281,15 +290,6 @@
    "cat": "Drones"
   },
   {
-   "title": "Samyang’s One-of-a-Kind AF 28-135mm f/2.8 Lens Could Be a Head-Turner",
-   "link": "https://petapixel.com/2026/12/17/samyangs-one-of-a-kind-af-28-135mm-f-2-8-lens-could-be-a-head-turner/",
-   "source": "PetaPixel",
-   "date": "2026-12-17T14:40:58+00:00",
-   "summary": "Samyang is gearing up to release an impressive lens at CP+ 2027 in February. [ Read More ]",
-   "img": "https://petapixel.com/assets/uploads/2026/12/samyang-af-28-135-featured.jpg",
-   "cat": "Cameras"
-  },
-  {
    "title": "Airspace Security as a Service: Hidden Level Expands Into Industrial Infrastructure",
    "link": "https://dronelife.com/2026/12/17/hidden-level-airspace-monitoring-services/",
    "source": "DroneLife",
@@ -389,15 +389,6 @@
    "cat": "Marketing"
   },
   {
-   "title": "This DJI Flip Drone Bundle Could Be the Perfect Holiday Stocking Stuffer",
-   "link": "https://nofilmschool.com/dji-flip-drone-bundle",
-   "source": "No Film School",
-   "date": "2026-12-16T19:00:02+00:00",
-   "summary": "This could be a perfect holiday stocking stuffer if you’re looking for a gift for yourself or a filmmaker in your life who’s been interested in aerial videography but…",
-   "img": "https://nofilmschool.com/media-library/a-family-plays-with-a-dog-as-a-drone-flies-overhead-in-a-mountain-meadow.jpg?id=68941860&width=980",
-   "cat": "Drones"
-  },
-  {
    "title": "Integrated Marketing Starts With One Market Story – The Work Most Often Left Undone",
    "link": "https://www.searchenginejournal.com/integrated-marketing-starts-with-one-market-story-most-teams-skip-it/597441/",
    "source": "Search Engine Journal",
@@ -485,6 +476,15 @@
    "date": "2026-12-15T16:36:38+00:00",
    "summary": "Japan is taking another step toward reducing its dependence on foreign-made drone technology, and this time, it’s focusing on something that often gets less attention…",
    "img": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/Terra-Drone-B1-interceptor-drone.jpg?quality=82&#038;strip=all&#038;w=1200",
+   "cat": "Drones"
+  },
+  {
+   "title": "While Part 108 Waits, the FAA’s BVLOS Waiver Strategy Is Paying Off",
+   "link": "https://dronelife.com/2026/12/15/faa-bvlos-waivers-utility-drone-operations/",
+   "source": "DroneLife",
+   "date": "2026-12-15T16:15:10+00:00",
+   "summary": "Four major U.S. utilities receive similar approvals to operate multiple drones simultaneously, reflecting years of work to streamline commercial drone permissions. While…",
+   "img": "",
    "cat": "Drones"
   },
   {
