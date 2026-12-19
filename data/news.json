@@ -1,6 +1,132 @@
 {
- "updated": "2026-12-18T21:24:48.178674+00:00",
+ "updated": "2026-12-19T02:58:26.406315+00:00",
  "items": [
+  {
+   "title": "Cybersecurity leaders are not alright",
+   "link": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+   "source": "TechCrunch",
+   "date": "2026-12-19T02:45:00+00:00",
+   "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers…",
+   "img": "",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "ACR gets film processing tools, better reflection removal, improved masks and more",
+   "link": "https://www.dpreview.com/news/acr-gets-film-processing-tools-better-reflection-removal-improved-masks-and-more/",
+   "source": "DPReview",
+   "date": "2026-12-19T01:10:22+00:00",
+   "summary": "Adobe has quietly put out what looks like a big update to Camera Raw",
+   "img": "https://www.dpreview.com/wp-content/uploads/2026/08/m_gi_adobe_photoshop_wordmark.jpeg",
+   "cat": "Cameras"
+  },
+  {
+   "title": "What Colossal didn’t say about its dire wolves",
+   "link": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
+   "source": "TechCrunch",
+   "date": "2026-12-19T01:10:18+00:00",
+   "summary": "The dire wolf story is coming apart.",
+   "img": "",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Peak Design wants your opinions on dual camera straps",
+   "link": "https://www.dpreview.com/news/peak-design-wants-your-opinions-on-dual-camera-straps/",
+   "source": "DPReview",
+   "date": "2026-12-19T00:07:28+00:00",
+   "summary": "The company is gathering \"hot takes\" from people who use two cameras at once.",
+   "img": "https://www.dpreview.com/wp-content/uploads/2026/12/m_gi_peak_design_logo_black.jpeg",
+   "cat": "Cameras"
+  },
+  {
+   "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
+   "link": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+   "source": "The Verge",
+   "date": "2026-12-18T23:47:42+00:00",
+   "summary": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year…",
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/asus-googlebook-android-17.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+   "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+   "source": "TechCrunch",
+   "date": "2026-12-18T23:43:27+00:00",
+   "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+   "img": "",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "ChatGPT’s Skydive voice control is now on Windows",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+   "source": "The Verge",
+   "date": "2026-12-18T23:04:08+00:00",
+   "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI…",
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Webb Offers a Possible First Look at the Universe’s Oldest, Most Massive Stars",
+   "link": "https://petapixel.com/2026/12/18/webb-offers-a-possible-first-look-at-the-universes-oldest-most-massive-stars/",
+   "source": "PetaPixel",
+   "date": "2026-12-18T23:00:02+00:00",
+   "summary": "NASA's James Webb Space Telescope (JWST) has delivered what scientists believe is the first look at some of the oldest stars in the universe. [ Read More ]",
+   "img": "https://petapixel.com/assets/uploads/2026/12/pristine-stars-featured.jpg",
+   "cat": "Cameras"
+  },
+  {
+   "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+   "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+   "source": "The Verge",
+   "date": "2026-12-18T22:37:33+00:00",
+   "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now…",
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
+   "link": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
+   "source": "TechCrunch",
+   "date": "2026-12-18T22:30:13+00:00",
+   "summary": "In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.",
+   "img": "",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+   "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+   "source": "TechCrunch",
+   "date": "2026-12-18T22:19:44+00:00",
+   "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+   "img": "",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "The Art of the Poster: How an Indie Illustrator Turns Films Like ‘Licorice Pizza’ Into Key Art",
+   "link": "https://nofilmschool.com/how-an-indie-illustrator-turns-films-like-licorice-pizza-into-key-art",
+   "source": "No Film School",
+   "date": "2026-12-18T22:15:03+00:00",
+   "summary": "In this episode of the No Film School Podcast , host GG Hawkins talks with Honolulu-based illustrator Kat Reeder about how she turned a director’s vision into…",
+   "img": "https://nofilmschool.com/media-library/licorice-pizza.jpg?id=68958877&width=980",
+   "cat": "Cameras"
+  },
+  {
+   "title": "What Lifetime's Holiday Thrillers Can Teach You About Plot Logic",
+   "link": "https://nofilmschool.com/lifetime-christmas-thriller-screenwriting-lessons",
+   "source": "No Film School",
+   "date": "2026-12-18T21:45:02+00:00",
+   "summary": "I'm not embarrassed to say that around the holidays, I'll happily turn on Hallmark or Lifetime to have on while I do some writing or gift wrapping. They are so…",
+   "img": "https://nofilmschool.com/media-library/a-woman-with-duct-tape-over-her-mouth-sits-in-a-chair-with-warm-lights-blurred-behind-her.jpg?id=68957503&width=980",
+   "cat": "Cameras"
+  },
+  {
+   "title": "SmallRig Says Its New 2-in-1 Camera Strap Holds 198 Pounds",
+   "link": "https://petapixel.com/2026/12/18/smallrig-says-its-new-2-in-1-camera-strap-holds-198-pounds/",
+   "source": "PetaPixel",
+   "date": "2026-12-18T21:30:52+00:00",
+   "summary": "SmallRig has introduced a $40 2-in-1 Camera Quick Release Shoulder Strap that converts between shoulder and wrist carry and offers one-handed length adjustment. [ Read…",
+   "img": "https://petapixel.com/assets/uploads/2026/12/SmallRig-2n1-Camera-Strap-PetaPixel-Cover.jpg",
+   "cat": "Cameras"
+  },
   {
    "title": "Unlock Some Helpful Holiday Savings With These Delkin Devices Memory Cards",
    "link": "https://nofilmschool.com/delkin-devices-memory-cards",
@@ -101,15 +227,6 @@
    "cat": "Tech and AI"
   },
   {
-   "title": "25 Last-Minute Photography Gifts for Every Budget",
-   "link": "https://petapixel.com/2026/12/18/25-last-minute-photography-gifts-for-every-budget/",
-   "source": "PetaPixel",
-   "date": "2026-12-18T19:00:59+00:00",
-   "summary": "Still shopping for a photographer? B&H has a wide range of photography gifts on sale — from useful accessories under $100 to cameras, lenses, and bigger upgrades for the…",
-   "img": "https://petapixel.com/assets/uploads/2026/12/Deals-Dec-18-2026-PetaPixel-Cover.jpg",
-   "cat": "Cameras"
-  },
-  {
    "title": "Apellix Joins $90 Million Initiative to Modernize U.S. Military Manufacturing",
    "link": "https://dronelife.com/2026/12/18/apellix-military-manufacturing-modernization/",
    "source": "DroneLife",
@@ -146,24 +263,6 @@
    "cat": "Marketing"
   },
   {
-   "title": "PetaPixel’s Bold Camera Predictions for 2027",
-   "link": "https://petapixel.com/2026/12/18/petapixels-bold-camera-predictions-for-2027/",
-   "source": "PetaPixel",
-   "date": "2026-12-18T18:00:29+00:00",
-   "summary": "For the sixth year in a row, PetaPixel has gathered its team together to gaze into the future and see the facts, the truths, that will come to pass in the camera…",
-   "img": "https://petapixel.com/assets/uploads/2026/12/PetaPixels-Bold-Camera-Predictions-for-2027-1600x840.jpg",
-   "cat": "Cameras"
-  },
-  {
-   "title": "Faster and Lighter: The Engineering Inside Hasselblad’s XCD 1,7/65E",
-   "link": "https://petapixel.com/2026/12/18/faster-and-lighter-the-engineering-inside-hasselblads-xcd-17-65e/",
-   "source": "PetaPixel",
-   "date": "2026-12-18T17:27:20+00:00",
-   "summary": "Packing for a hike to a favorite sunset spot usually requires some tough decisions that lead to the fastest, but heaviest, lenses being left behind. When the golden hour…",
-   "img": "https://petapixel.com/assets/uploads/2026/12/Hasselblad-XCD-65E-Cover3.jpg",
-   "cat": "Cameras"
-  },
-  {
    "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
    "link": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
    "source": "TechCrunch",
@@ -173,24 +272,6 @@
    "cat": "Tech and AI"
   },
   {
-   "title": "How Photographer Steven Madow Captured a Year of Rocket Launches in One Photo",
-   "link": "https://petapixel.com/2026/12/18/how-photographer-steven-madow-captured-a-year-of-rocket-launches-in-one-photo/",
-   "source": "PetaPixel",
-   "date": "2026-12-18T17:00:16+00:00",
-   "summary": "Steven Madow is an accomplished and talented rocket launch and astrophotographer. He is also now the first to capture a year of nighttime rocket launches in a single…",
-   "img": "https://petapixel.com/assets/uploads/2026/12/madow-launchpad-wrapped-featured-image-1600x840.jpg",
-   "cat": "Cameras"
-  },
-  {
-   "title": "The Strategy Behind Entering a Scene Late and Leaving Early",
-   "link": "https://nofilmschool.com/arrive-late-leave-early",
-   "source": "No Film School",
-   "date": "2026-12-18T17:00:02+00:00",
-   "summary": "I think every writer worth their salt has heard \" Arrive Late, Leave Early. \" It's one of those mantras screenwriting professors and websites like ours beat into your…",
-   "img": "https://nofilmschool.com/media-library/arrive-late-leave-early.jpg?id=68953814&width=980",
-   "cat": "Cameras"
-  },
-  {
    "title": "Hubble Captures Supernova Lighting Up Distant Spiral Galaxy",
    "link": "https://petapixel.com/2026/12/18/hubble-captures-supernova-lighting-up-distant-spiral-galaxy/",
    "source": "PetaPixel",
@@ -198,15 +279,6 @@
    "summary": "The Hubble Space Telescope has captured a remarkable image showing a supernova lighting up a distant spiral galaxy known as ESO 480-G11. [ Read More ]",
    "img": "https://petapixel.com/assets/uploads/2026/12/Exploding-Star-Hubble.jpg",
    "cat": "Audio and Light"
-  },
-  {
-   "title": "100 Ideophones Every Writer Should Keep in Their Back Pocket",
-   "link": "https://nofilmschool.com/ideophones-for-writers",
-   "source": "No Film School",
-   "date": "2026-12-18T16:30:02+00:00",
-   "summary": "The more I write, the more I accept that I will never know everything about the English language. But I love learning new words and definitions, then bringing them back…",
-   "img": "https://nofilmschool.com/media-library/ideophones.jpg?id=68909445&width=980",
-   "cat": "Cameras"
   },
   {
    "title": "OpenAI adds live video chat to ChatGPT",
@@ -236,15 +308,6 @@
    "cat": "Tech and AI"
   },
   {
-   "title": "007 First Light is getting a sequel",
-   "link": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel",
-   "source": "The Verge",
-   "date": "2026-12-18T15:18:04+00:00",
-   "summary": "Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. There aren't many details available yet, but the…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/ss_7683959b09f7863c5eb23bfdbcf039269765b5d6.1920x1080.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "cat": "Tech and AI"
-  },
-  {
    "title": "Google, Bing & ChatGPT Count AI Visibility 3 Different Ways – None Show The Prompt via @sejournal, @TaylorDanRW",
    "link": "https://www.searchenginejournal.com/google-bing-chatgpt-count-ai-visibility-3-different-ways-none-show-the-prompt/600603/",
    "source": "Search Engine Journal",
@@ -254,33 +317,6 @@
    "cat": "Marketing"
   },
   {
-   "title": "The Snap Specs are a disaster",
-   "link": "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses",
-   "source": "The Verge",
-   "date": "2026-12-18T14:39:32+00:00",
-   "summary": "In all my time using Snap's new augmented-reality Specs glasses, I thought I saw the future exactly once. I spent days trying to figure out why these glasses exist and…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268891_Snap_Specs_JSoares_0021.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "The first live-action Zelda movie footage is coming next week",
-   "link": "https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date",
-   "source": "The Verge",
-   "date": "2026-12-18T14:21:39+00:00",
-   "summary": "Nintendo has one big reveal in store for 2026. This morning the company announced that it's holding a Nintendo Direct presentation next week, and this one will be…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/G59oahJWkAAai0d.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
-   "link": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
-   "source": "The Verge",
-   "date": "2026-12-18T14:18:28+00:00",
-   "summary": "An Australian electronics retailer appears to have leaked details about Google's next midrange Pixel phone. A Redditor snapped a photo of a display at a JB Hi-Fi store…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/pixel11a.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "cat": "Tech and AI"
-  },
-  {
    "title": "Google’s ‘Googlebot Whisperer’ Martin Splitt Leaves The Company via @sejournal, @MattGSouthern",
    "link": "https://www.searchenginejournal.com/martin-splitt-leaves-google/602159/",
    "source": "Search Engine Journal",
@@ -288,15 +324,6 @@
    "summary": "Martin Splitt has left Google, saying its leadership and Search organization changed 'not in bad ways' but he no longer feels at home. The post Google’s ‘Googlebot…",
    "img": "",
    "cat": "Marketing"
-  },
-  {
-   "title": "Silksong’s first expansion feels like a grand pirate adventure",
-   "link": "https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review",
-   "source": "The Verge",
-   "date": "2026-12-18T14:00:00+00:00",
-   "summary": "Hollow Knight: Silksong was already a vast game before its new, free Sea of Sorrow expansion was released last week. With Silksong, developer Team Cherry constructed an…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_505522.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "cat": "Tech and AI"
   },
   {
    "title": "Google’s December 2026 Core Update Finishes Rolling Out via @sejournal, @MattGSouthern",
@@ -317,15 +344,6 @@
    "cat": "Marketing"
   },
   {
-   "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-   "source": "The Verge",
-   "date": "2026-12-18T13:00:03+00:00",
-   "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "cat": "Tech and AI"
-  },
-  {
    "title": "Axon says police drones are cutting response times by 65%",
    "link": "https://dronedj.com/2026/12/18/axon-air-dfr-skydio-drone/",
    "source": "DroneDJ",
@@ -342,24 +360,6 @@
    "summary": "Consumer drone maker Ruko is heading to CES 2027 with two products that put the spotlight on its growing imaging ambitions: the F11PRO 2 Plus (RC4) drone and an all-new…",
    "img": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/new-ruko-drone-f11pro-plus-2-rc4-touchscreen-controller.jpg?quality=82&#038;strip=all&#038;w=1200",
    "cat": "Drones"
-  },
-  {
-   "title": "In 2026, we asked what TVs were really doing with our data",
-   "link": "https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying",
-   "source": "The Verge",
-   "date": "2026-12-18T12:00:00+00:00",
-   "summary": "The past few months have seen the biggest conversation around TV privacy in a decade - at least since Vizio settled claims it was spying on TV viewing in 2017. That…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/TV-PRIVACY.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how",
-   "link": "https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day",
-   "source": "The Verge",
-   "date": "2026-12-18T12:00:00+00:00",
-   "summary": "Can Rivian catch up to Tesla? It's a question I pondered during Rivian's AI and Autonomy event last week in Palo Alto, California, at which the automaker made a series…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309066915.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "cat": "Tech and AI"
   },
   {
    "title": "NIX Ronin 4D Base Plate – Clear ToF Sensors and Forward Mic Mounts",
