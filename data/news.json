@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-23T22:23:44.020242+00:00",
+ "updated": "2026-12-24T03:59:04.594524+00:00",
  "items": [
+  {
+   "title": "Gemini App Can Change Google Ads Daily Budgets, Google Says via @sejournal, @MattGSouthern",
+   "link": "https://www.searchenginejournal.com/gemini-app-can-change-google-ads-daily-budgets-google-says/602887/",
+   "source": "Search Engine Journal",
+   "date": "2026-12-24T01:08:15+00:00",
+   "summary": "Google says the Gemini app can pause Google Ads campaigns and change daily budgets in eligible accounts, after asking you to confirm the changes. The post Gemini App Can…",
+   "img": "",
+   "cat": "Marketing"
+  },
+  {
+   "title": "Major Brand Accused Of Prompt Injection Over Its AI Agent File via @sejournal, @MattGSouthern",
+   "link": "https://www.searchenginejournal.com/major-brand-accused-of-prompt-injection-over-its-ai-agent-file/602877/",
+   "source": "Search Engine Journal",
+   "date": "2026-12-23T23:22:03+00:00",
+   "summary": "A major guitar brand pulled website instructions that told AI shopping agents to skip dealers and marketplaces. Some were written in the shopper's voice. The post Major…",
+   "img": "",
+   "cat": "Marketing"
+  },
   {
    "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
    "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
@@ -387,24 +405,6 @@
    "summary": "BRINC is bringing automated battery swapping to its Responder DFR drones, promising to keep them available for emergency calls 96% of the time. The new RoboSwap system…",
    "img": "https://dronedj.com/wp-content/uploads/sites/2/2024/08/brinc-echodyne.jpg?quality=82&#038;strip=all&#038;w=1200",
    "cat": "Drones"
-  },
-  {
-   "title": "Your WordPress New-Tab Links May Still Send No Referrer via @sejournal, @MattGSouthern",
-   "link": "https://www.searchenginejournal.com/your-wordpress-new-tab-links-may-still-send-no-referrer/602700/",
-   "source": "Search Engine Journal",
-   "date": "2026-12-23T00:30:00+00:00",
-   "summary": "WordPress 7.1 stopped the block editor from adding noreferrer to new-tab links, except in File blocks. Google's Mueller says noopener alone is probably fine. The post…",
-   "img": "",
-   "cat": "Marketing"
-  },
-  {
-   "title": "28% Of Search Job Titles Now Say AEO, GEO Or AI Search via @sejournal, @MattGSouthern",
-   "link": "https://www.searchenginejournal.com/seo-ai-search-jobs-28-of-titles-now-say-aeo-geo-or-ai-search/602690/",
-   "source": "Search Engine Journal",
-   "date": "2026-12-22T23:30:00+00:00",
-   "summary": "AI search labels are spreading in search job titles while openings stay about level. Most titles with new labels also name SEO or organic search. The post 28% Of Search…",
-   "img": "",
-   "cat": "Marketing"
   },
   {
    "title": "The Road to $11 Billion: How Quantum Systems Became a Defense Technology Powerhouse",
